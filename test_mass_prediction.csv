@@ -1,0 +1,16 @@
+recency,history,mens,womens,zip_code,newbie,channel
+1,100.50,1,0,Urban,0,Web
+6,250.00,0,1,Surburban,1,Phone
+12,0.00,0,0,Rural,1,Web
+3,780.20,1,1,Urban,0,Multichannel
+8,45.00,0,1,Surburban,0,Phone
+2,1500.75,1,0,Rural,1,Web
+10,320.00,0,1,Urban,0,Multichannel
+4,0.00,0,0,Surburban,1,Web
+7,890.60,1,1,Rural,0,Phone
+5,210.30,0,0,Urban,1,Web
+9,650.00,1,1,Surburban,0,Multichannel
+11,120.40,0,1,Rural,1,Phone
+2,430.00,1,0,Urban,0,Web
+6,0.00,0,0,Surburban,1,Web
+12,1100.25,1,1,Rural,0,Phone
